@@ -1,0 +1,6 @@
+key,value
+invoicePrefix,BNK
+nextInvoiceNumber,1
+defaultType,Invoice
+currency,ZAR
+priceBasis,VAT-exclusive

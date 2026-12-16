@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b1c1b">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Private BNK Chicken staff invoice and receipt workspace.">
+  <title>BNK Chicken | Staff Invoice Desk</title>
+  <link rel="icon" href="assets/bnklogo-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main id="login-screen" class="login-screen">
+    <section class="login-card" aria-labelledby="login-title">
+      <img class="login-logo" src="assets/bnklogo-full.webp" alt="BNK Chicken — Farm Fresh, Free Range Chickens">
+      <p class="eyebrow">STAFF WORKSPACE</p>
+      <h1 id="login-title">Invoice desk, kept close.</h1>
+      <p class="login-copy">Create BNK Chicken invoices and receipts from your phone. Your records stay in this browser until you export or replace them.</p>
+      <form id="login-form" class="stack-form">
+        <label>Staff username<input id="login-user" name="username" autocomplete="username" required></label>
+        <label>Shared password<input id="login-password" name="password" type="password" autocomplete="current-password" required></label>
+        <button class="button button-primary button-wide" type="submit">Enter staff workspace <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="login-footnote">Shared access is configured for the internal prototype. Stronger account security can be added when a backend is introduced.</p>
+    </section>
+  </main>
+
+  <div id="app-shell" class="app-shell is-hidden">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <img src="assets/bnklogo-full.webp" alt="BNK Chicken">
+        <span class="staff-pill">STAFF ONLY</span>
+      </div>
+      <nav id="side-nav" class="side-nav" aria-label="Main navigation">
+        <button class="nav-item is-active" data-view="overview"><span>01</span>Overview</button>
+        <button class="nav-item" data-view="builder"><span>02</span>New document</button>
+        <button class="nav-item" data-view="records"><span>03</span>Records</button>
+        <button class="nav-item" data-view="directory"><span>04</span>Directory</button>
+        <button class="nav-item" data-view="data"><span>05</span>CSV data centre</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="secure-note"><span class="status-dot"></span><span>Local browser storage</span></div>
+        <button id="logout-button" class="text-button">Log out</button>
+      </div>
+    </aside>
+    <div id="menu-backdrop" class="menu-backdrop is-hidden" aria-hidden="true"></div>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">BNK CHICKEN / STAFF</p>
+          <h2 id="view-title">Overview</h2>
+        </div>
+        <div class="topbar-actions">
+          <button id="menu-toggle" class="button button-ghost menu-toggle" aria-expanded="false" aria-controls="sidebar">Menu</button>
+          <button id="top-new-document" class="button button-primary">+ <span class="desktop-only">New document</span><span class="mobile-only">New</span></button>
+        </div>
+      </header>
+      <div id="view-root" class="view-root"></div>
+    </section>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <button class="nav-item is-active" data-view="overview"><span>01</span>Home</button>
+      <button class="nav-item" data-view="builder"><span>02</span>New</button>
+      <button class="nav-item" data-view="records"><span>03</span>Records</button>
+      <button class="nav-item" data-view="data"><span>04</span>Data</button>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>

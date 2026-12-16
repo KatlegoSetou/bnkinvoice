@@ -1,0 +1,1 @@
+id,invoiceNumber,type,issueDate,clientId,clientName,clientContact,clientAddress,subtotal,vatRate,vatAmount,total,status,notes,createdAt,itemsJson

@@ -1,0 +1,3 @@
+id,sku,name,description,price,vatEligible,active
+PRD-001,CHICKEN-WHOLE,Whole free-range chicken,Farm fresh whole chicken,95.00,true,true
+PRD-002,CHICKEN-PIECES,Chicken portions,Farm fresh chicken portions,85.00,true,true
